@@ -1,0 +1,374 @@
+{
+  "users": [
+    {
+      "id": "d097b625-4523-4c33-9fe1-e6de488c3067",
+      "name": "Jane Doe (Instructor)",
+      "email": "jane@lms.com",
+      "password": "$2a$10$qa/Biaq2iwlthSgK/jWBROhS67bZiCA7t7XySaq8EkTcgj1F69QRu",
+      "role": "instructor",
+      "created_at": "2026-06-23T14:54:25.358Z"
+    },
+    {
+      "id": "56a636a8-ab81-4754-b1d2-701dc56f9211",
+      "name": "John Smith (Instructor)",
+      "email": "john@lms.com",
+      "password": "$2a$10$qa/Biaq2iwlthSgK/jWBROhS67bZiCA7t7XySaq8EkTcgj1F69QRu",
+      "role": "instructor",
+      "created_at": "2026-06-23T14:54:25.361Z"
+    },
+    {
+      "id": "5ad16cd2-cd1d-4687-94f1-6ff391808727",
+      "name": "Alice Cooper",
+      "email": "alice@lms.com",
+      "password": "$2a$10$qa/Biaq2iwlthSgK/jWBROhS67bZiCA7t7XySaq8EkTcgj1F69QRu",
+      "role": "student",
+      "created_at": "2026-06-23T14:54:25.363Z"
+    },
+    {
+      "id": "4ff0e788-9d50-4a77-9012-57f6025230eb",
+      "name": "Bob Dylan",
+      "email": "bob@lms.com",
+      "password": "$2a$10$qa/Biaq2iwlthSgK/jWBROhS67bZiCA7t7XySaq8EkTcgj1F69QRu",
+      "role": "student",
+      "created_at": "2026-06-23T14:54:25.364Z"
+    },
+    {
+      "id": "a2fa323c-e4c0-4099-8cf0-4e7997c84c09",
+      "name": "Admin User",
+      "email": "admin@lms.com",
+      "password": "$2a$10$qa/Biaq2iwlthSgK/jWBROhS67bZiCA7t7XySaq8EkTcgj1F69QRu",
+      "role": "admin",
+      "created_at": "2026-06-23T14:54:25.364Z"
+    },
+    {
+      "id": "9886dea3-91d1-43e4-a2fe-da245a02facd",
+      "name": "Test Student",
+      "email": "test_student_1782226478726@lms.com",
+      "password": "$2a$10$vDJ5cz1bK9d/RKiENZ8DgOU39.xWfpsQ4qr07EseK167jdytxesNO",
+      "role": "student",
+      "created_at": "2026-06-23T14:54:38.878Z"
+    },
+    {
+      "id": "eb6601ca-48fd-44b8-b561-cbac82e8716f",
+      "name": "Test Student",
+      "email": "test_student_1782226508650@lms.com",
+      "password": "$2a$10$QKCL6WLH5DgtL8NzMyS.2.v6nqrNSUlK0pj6H37ZbkPkEnCdNXCfm",
+      "role": "student",
+      "created_at": "2026-06-23T14:55:08.856Z"
+    }
+  ],
+  "courses": [
+    {
+      "id": "56b5ed99-2417-4619-907e-351bad486378",
+      "title": "Complete Web Development Bootcamp",
+      "description": "Learn HTML, CSS, JavaScript, React, and build beautiful fully functional web applications from scratch.",
+      "instructor_id": "d097b625-4523-4c33-9fe1-e6de488c3067",
+      "category": "Web Development",
+      "thumbnail": "https://images.unsplash.com/photo-1587620962725-abab7fe55159?auto=format&fit=crop&w=800&q=80",
+      "price": 49.99,
+      "difficulty": "beginner",
+      "created_at": "2026-06-23T14:54:25.365Z"
+    },
+    {
+      "id": "b52760e4-ba4f-4233-88ad-64f53670c181",
+      "title": "UX/UI Design Essentials",
+      "description": "Master Figma, create interactive prototypes, and design responsive user interfaces following UI/UX best practices.",
+      "instructor_id": "d097b625-4523-4c33-9fe1-e6de488c3067",
+      "category": "Design",
+      "thumbnail": "https://images.unsplash.com/photo-1561070791-26c113006238?auto=format&fit=crop&w=800&q=80",
+      "price": 0,
+      "difficulty": "intermediate",
+      "created_at": "2026-06-23T14:54:25.366Z"
+    },
+    {
+      "id": "a9871deb-ade3-400c-8443-e4e4f325b267",
+      "title": "Python for Data Science & ML",
+      "description": "Go from zero to hero in Python, data analysis using Pandas/NumPy, statistics, and building machine learning models.",
+      "instructor_id": "56a636a8-ab81-4754-b1d2-701dc56f9211",
+      "category": "Data Science",
+      "thumbnail": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=800&q=80",
+      "price": 89.99,
+      "difficulty": "advanced",
+      "created_at": "2026-06-23T14:54:25.366Z"
+    },
+    {
+      "id": "039fcf3b-0468-4316-a524-7cd7a4129c0d",
+      "title": "Advanced React Patterns",
+      "description": "Explore Render Props, HOCs, Custom Hooks, and state machines in React.",
+      "instructor_id": "d097b625-4523-4c33-9fe1-e6de488c3067",
+      "category": "Web Development",
+      "price": 19.99,
+      "difficulty": "advanced",
+      "created_at": "2026-06-23T14:55:09.398Z"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "433c42d9-b809-4f9f-891c-2b9f470d2dcc",
+      "course_id": "56b5ed99-2417-4619-907e-351bad486378",
+      "title": "Introduction to HTML & CSS",
+      "content": "# HTML & CSS Basics\n\nHTML provides structure, CSS provides styling. Let us build our first page!",
+      "video_url": "https://www.youtube.com/embed/Dp6lbcAD9gw",
+      "order_index": 1,
+      "duration_mins": 15,
+      "created_at": "2026-06-23T14:54:25.367Z"
+    },
+    {
+      "id": "366ac8de-f060-44f8-a605-a16b765b6e34",
+      "course_id": "56b5ed99-2417-4619-907e-351bad486378",
+      "title": "CSS Flexbox and Grid Layouts",
+      "content": "# Advanced Layouts\n\nMaster Flexbox axis alignment and Grid layout structures.",
+      "video_url": "https://www.youtube.com/embed/3YW-J0S1NPM",
+      "order_index": 2,
+      "duration_mins": 25,
+      "created_at": "2026-06-23T14:54:25.368Z"
+    },
+    {
+      "id": "d2b14146-e034-4e58-bc3f-1850d9ad9c92",
+      "course_id": "56b5ed99-2417-4619-907e-351bad486378",
+      "title": "Introduction to JavaScript",
+      "content": "# JavaScript Basics\n\nVariables, functions, loops, DOM manipulation.",
+      "video_url": "https://www.youtube.com/embed/W6NZfCO5SIk",
+      "order_index": 3,
+      "duration_mins": 30,
+      "created_at": "2026-06-23T14:54:25.369Z"
+    },
+    {
+      "id": "1a684561-d925-46bf-8f66-f97104ce7614",
+      "course_id": "56b5ed99-2417-4619-907e-351bad486378",
+      "title": "Dynamic Web Apps with React",
+      "content": "# React Hooks & Components\n\nExplore functional components, JSX, props, and states.",
+      "video_url": "https://www.youtube.com/embed/Ke90Tje7VS0",
+      "order_index": 4,
+      "duration_mins": 45,
+      "created_at": "2026-06-23T14:54:25.369Z"
+    },
+    {
+      "id": "80d75152-aab5-46a4-b2f9-31915710eb29",
+      "course_id": "b52760e4-ba4f-4233-88ad-64f53670c181",
+      "title": "Principles of Modern UI Design",
+      "content": "# UI Design Fundamentals\n\nLearn layout grids, visual hierarchy, typography rules, and color palettes.",
+      "video_url": "https://www.youtube.com/embed/c9Wg6A_L_D8",
+      "order_index": 1,
+      "duration_mins": 20,
+      "created_at": "2026-06-23T14:54:25.370Z"
+    },
+    {
+      "id": "5e5c4763-f8a0-456f-8700-15179928fb09",
+      "course_id": "b52760e4-ba4f-4233-88ad-64f53670c181",
+      "title": "Designing Layouts in Figma",
+      "content": "# Designing in Figma\n\nUse components, variants, auto-layout, and styles.",
+      "video_url": "https://www.youtube.com/embed/jwCmIBJ8jA4",
+      "order_index": 2,
+      "duration_mins": 35,
+      "created_at": "2026-06-23T14:54:25.371Z"
+    },
+    {
+      "id": "35d0829a-ae07-4590-9000-57d4fd14e994",
+      "course_id": "b52760e4-ba4f-4233-88ad-64f53670c181",
+      "title": "User Testing and Prototyping",
+      "content": "# Prototyping & Testing\n\nSet up smart animate transitions and run user usability tests.",
+      "video_url": "https://www.youtube.com/embed/1v0oP9Y8h_0",
+      "order_index": 3,
+      "duration_mins": 25,
+      "created_at": "2026-06-23T14:54:25.372Z"
+    },
+    {
+      "id": "f52e2169-14c6-40cc-bdf9-30c4d096ee67",
+      "course_id": "a9871deb-ade3-400c-8443-e4e4f325b267",
+      "title": "Python Basics & Setup",
+      "content": "# Python Syntax\n\nGetting started with strings, integers, arrays, and standard libraries.",
+      "video_url": "https://www.youtube.com/embed/rfscVS0vtbw",
+      "order_index": 1,
+      "duration_mins": 15,
+      "created_at": "2026-06-23T14:54:25.373Z"
+    },
+    {
+      "id": "8b080326-7ebe-4f2c-b42f-26db2082e8a2",
+      "course_id": "a9871deb-ade3-400c-8443-e4e4f325b267",
+      "title": "Data Manipulation with Pandas & NumPy",
+      "content": "# Dataframes & Arrays\n\nIndexing, filtering, aggregation, and sorting data.",
+      "video_url": "https://www.youtube.com/embed/gpColJDGW3c",
+      "order_index": 2,
+      "duration_mins": 40,
+      "created_at": "2026-06-23T14:54:25.373Z"
+    },
+    {
+      "id": "13446201-16a4-4664-a60e-d72a78a63671",
+      "course_id": "a9871deb-ade3-400c-8443-e4e4f325b267",
+      "title": "Data Visualization with Matplotlib",
+      "content": "# Plots & Charts\n\nDraw line plots, scatter plots, bar charts, and histograms.",
+      "video_url": "https://www.youtube.com/embed/OZOOLe20ap4",
+      "order_index": 3,
+      "duration_mins": 30,
+      "created_at": "2026-06-23T14:54:25.376Z"
+    },
+    {
+      "id": "ff3391d1-484f-48e6-9e49-5442a4407270",
+      "course_id": "a9871deb-ade3-400c-8443-e4e4f325b267",
+      "title": "Intro to Machine Learning with Scikit-Learn",
+      "content": "# Supervised Models\n\nTrain linear regressions, decision trees, and evaluate model performance.",
+      "video_url": "https://www.youtube.com/embed/M9Itm95JzL0",
+      "order_index": 4,
+      "duration_mins": 60,
+      "created_at": "2026-06-23T14:54:25.378Z"
+    }
+  ],
+  "enrollments": [
+    {
+      "id": "3149bc2e-8ad1-4836-94a1-1c82a3b638c9",
+      "user_id": "5ad16cd2-cd1d-4687-94f1-6ff391808727",
+      "course_id": "56b5ed99-2417-4619-907e-351bad486378",
+      "enrolled_at": "2026-06-23T14:54:25.390Z",
+      "progress_percentage": 25
+    },
+    {
+      "id": "e93cff6d-124a-4d33-812c-61240c31959e",
+      "user_id": "9886dea3-91d1-43e4-a2fe-da245a02facd",
+      "course_id": "56b5ed99-2417-4619-907e-351bad486378",
+      "enrolled_at": "2026-06-23T14:54:39.060Z",
+      "progress_percentage": 25
+    },
+    {
+      "id": "13629c33-7673-4397-a423-14cd52c8f2c6",
+      "user_id": "eb6601ca-48fd-44b8-b561-cbac82e8716f",
+      "course_id": "56b5ed99-2417-4619-907e-351bad486378",
+      "enrolled_at": "2026-06-23T14:55:09.103Z",
+      "progress_percentage": 25
+    }
+  ],
+  "lesson_progress": [
+    {
+      "id": "8e71b199-8033-4018-9a43-e97d8660bd06",
+      "user_id": "5ad16cd2-cd1d-4687-94f1-6ff391808727",
+      "lesson_id": "433c42d9-b809-4f9f-891c-2b9f470d2dcc",
+      "completed": 1,
+      "completed_at": "2026-06-23T14:54:25.394Z"
+    },
+    {
+      "id": "3676b4f4-6c3d-4503-b060-c9401c2c82c4",
+      "user_id": "9886dea3-91d1-43e4-a2fe-da245a02facd",
+      "lesson_id": "433c42d9-b809-4f9f-891c-2b9f470d2dcc",
+      "completed": 1,
+      "completed_at": "2026-06-23T14:54:39.090Z"
+    },
+    {
+      "id": "b0654d8e-7840-499c-9041-3af9856cb604",
+      "user_id": "eb6601ca-48fd-44b8-b561-cbac82e8716f",
+      "lesson_id": "433c42d9-b809-4f9f-891c-2b9f470d2dcc",
+      "completed": 1,
+      "completed_at": "2026-06-23T14:55:09.130Z"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "c167d751-4109-4b6e-9bc2-8018786b7a83",
+      "course_id": "56b5ed99-2417-4619-907e-351bad486378",
+      "title": "Web Development Basics Quiz",
+      "created_at": "2026-06-23T14:54:25.379Z"
+    },
+    {
+      "id": "e29380aa-2b7e-4ca4-9ed6-3967f112c7af",
+      "course_id": "a9871deb-ade3-400c-8443-e4e4f325b267",
+      "title": "Data Science Concepts Quiz",
+      "created_at": "2026-06-23T14:54:25.383Z"
+    }
+  ],
+  "quiz_questions": [
+    {
+      "id": "4b6adcf2-2239-4521-b82b-637e5e038878",
+      "quiz_id": "c167d751-4109-4b6e-9bc2-8018786b7a83",
+      "question_text": "What does HTML stand for?",
+      "options": "[\"Hyper Text Markup Language\",\"High Text Markdown Language\",\"Hyperlink Text Markup Language\",\"Home Tool Markup Language\"]",
+      "correct_option_index": 0
+    },
+    {
+      "id": "0eb91e00-5861-4fa6-8a7a-42474675bce0",
+      "quiz_id": "c167d751-4109-4b6e-9bc2-8018786b7a83",
+      "question_text": "Which CSS property controls the alignment of items along the main axis in Flexbox?",
+      "options": "[\"align-items\",\"justify-content\",\"align-content\",\"flex-direction\"]",
+      "correct_option_index": 1
+    },
+    {
+      "id": "eab9d13c-7046-49c8-a3fc-c83b3c8e9d0e",
+      "quiz_id": "c167d751-4109-4b6e-9bc2-8018786b7a83",
+      "question_text": "Which React hook is used to perform side effects in functional components?",
+      "options": "[\"useState\",\"useContext\",\"useEffect\",\"useMemo\"]",
+      "correct_option_index": 2
+    },
+    {
+      "id": "2fd8514f-dec3-4bfa-90b2-cd229827e3b3",
+      "quiz_id": "e29380aa-2b7e-4ca4-9ed6-3967f112c7af",
+      "question_text": "Which library is primarily used for data manipulation and analysis in Python?",
+      "options": "[\"Matplotlib\",\"Pandas\",\"Scikit-Learn\",\"TensorFlow\"]",
+      "correct_option_index": 1
+    },
+    {
+      "id": "7bc408a1-9477-4c5e-a2fe-5dfc2d4a82ae",
+      "quiz_id": "e29380aa-2b7e-4ca4-9ed6-3967f112c7af",
+      "question_text": "What type of machine learning uses labeled data for training?",
+      "options": "[\"Unsupervised Learning\",\"Supervised Learning\",\"Reinforcement Learning\",\"Semi-supervised Learning\"]",
+      "correct_option_index": 1
+    }
+  ],
+  "quiz_submissions": [
+    {
+      "id": "f27854d5-61f6-48ff-9f25-1390e71537a2",
+      "user_id": "9886dea3-91d1-43e4-a2fe-da245a02facd",
+      "quiz_id": "c167d751-4109-4b6e-9bc2-8018786b7a83",
+      "score": 33.3,
+      "passed": 0,
+      "submitted_at": "2026-06-23T14:54:39.135Z"
+    },
+    {
+      "id": "cb7fe193-21e1-42f0-aebc-2acfe68a17eb",
+      "user_id": "eb6601ca-48fd-44b8-b561-cbac82e8716f",
+      "quiz_id": "c167d751-4109-4b6e-9bc2-8018786b7a83",
+      "score": 33.3,
+      "passed": 0,
+      "submitted_at": "2026-06-23T14:55:09.162Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "0572d8e9-7e7d-4806-89b5-fd9f84af4c2f",
+      "user_id": "5ad16cd2-cd1d-4687-94f1-6ff391808727",
+      "course_id": "56b5ed99-2417-4619-907e-351bad486378",
+      "rating": 5,
+      "comment": "Absolutely fantastic bootcamp! Explained React hooks so clearly.",
+      "created_at": "2026-06-23T14:54:25.385Z"
+    },
+    {
+      "id": "0a746ecf-7d73-45e3-8056-9d7f1b4d871b",
+      "user_id": "4ff0e788-9d50-4a77-9012-57f6025230eb",
+      "course_id": "56b5ed99-2417-4619-907e-351bad486378",
+      "rating": 4,
+      "comment": "Great introduction. Flexbox tutorials were extremely helpful.",
+      "created_at": "2026-06-23T14:54:25.386Z"
+    },
+    {
+      "id": "62402649-8214-4726-abc7-a2b69621553d",
+      "user_id": "4ff0e788-9d50-4a77-9012-57f6025230eb",
+      "course_id": "a9871deb-ade3-400c-8443-e4e4f325b267",
+      "rating": 5,
+      "comment": "Loved the pandas and machine learning lessons. Clear explanations.",
+      "created_at": "2026-06-23T14:54:25.389Z"
+    },
+    {
+      "id": "45e4009a-48fd-4185-a17b-06bbbabb2300",
+      "user_id": "9886dea3-91d1-43e4-a2fe-da245a02facd",
+      "course_id": "56b5ed99-2417-4619-907e-351bad486378",
+      "rating": 5,
+      "comment": "Brilliant course content! The tests are perfect.",
+      "created_at": "2026-06-23T14:54:39.152Z"
+    },
+    {
+      "id": "c5369803-0a09-4369-b79f-80d964510fa1",
+      "user_id": "eb6601ca-48fd-44b8-b561-cbac82e8716f",
+      "course_id": "56b5ed99-2417-4619-907e-351bad486378",
+      "rating": 5,
+      "comment": "Brilliant course content! The tests are perfect.",
+      "created_at": "2026-06-23T14:55:09.176Z"
+    }
+  ]
+}
